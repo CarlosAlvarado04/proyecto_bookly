@@ -13,6 +13,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+        <script src="js/gestion_formulario.js"></script>
 </head>
 
 <body>
@@ -60,11 +61,12 @@
         <div class="row">
             <div class="col-md-4">
                 <div class="card">
-                    <img src="images/greatgatsby.jpeg" class="card-img-top" alt="El Gran Gatsby" style="height: 300px; width: 200px;"  />
+                    <img src="images/greatgatsby.jpeg" class="card-img-top" alt="El Gran Gatsby"
+                        style="height: 300px; width: 200px;" />
                     <div class="card-body">
                         <h5 class="card-title">El Gran Gatsby</h5>
                         <p class="card-text">
-                            Una historia clásica sobre la ambición y el amor.                            
+                            Una historia clásica sobre la ambición y el amor.
                         </p>
                         <a href="#" class="btn btn-primary">Leer más</a>
                     </div>
@@ -73,7 +75,8 @@
             <!-- Otro libro-->
             <div class="col-md-4">
                 <div class="card">
-                    <img src="images/franky.jpeg" class="card-img-top" alt="Libro frankenstein" style="height: 300px; width: 200px;"  />
+                    <img src="images/franky.jpeg" class="card-img-top" alt="Libro frankenstein"
+                        style="height: 300px; width: 200px;" />
                     <div class="card-body">
                         <h5 class="card-title">Frankenstein</h5>
                         <p class="card-text">Es una novela gótica y revolucionaria.</p>
@@ -83,8 +86,28 @@
             </div>
             <!-- Más tarjetas de libros -->
 
-            
+
         </div>
+    </section>
+
+    <!-- Formulario de Reseñas -->
+    <section id="formulario-resena" class="container py-5">
+        <h2 class="text-center mb-4">Agrega tu Reseña</h2>
+        <form id="resenaForm" onsubmit="validaFormulario();">
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" required />
+            </div>
+            <div class="mb-3">
+                <label for="libro" class="form-label">Libro</label>
+                <input type="text" class="form-control" id="libro" required />
+            </div>
+            <div class="mb-3">
+                <label for="comentario" class="form-label">Comentario</label>
+                <textarea class="form-control" id="comentario" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar Reseña</button>
+        </form>
     </section>
 
 </body>
