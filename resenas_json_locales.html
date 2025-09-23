@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bookly - Reseñas de Libros - JSON - Local</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min
+.css" rel="stylesheet" />
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundl
+e.min.js"></script>
+    <script src="js/resenas_json_local.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Bookly - JSON - Local</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reseñas">Reseñas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#login">Ingresar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1>Descubre y Comparte Opiniones Sobre Tus Libros Favoritos</h1>
+            <p class="lead">
+                Explora reseñas y añade tus propias experiencias de lectura.
+            </p>
+            <a href="#reseñas" class="btn btn-light btn-lg">Ver Reseñas</a>
+        </div>
+    </header>
+    <!-- Filtro de Reseñas -->
+    <section class="container py-3">
+        <div class="mb-3">
+            <label for="filtroPuntuacion" class="form-label">Filtrar por puntuación:</label>
+            <select id="filtroPuntuacion" class="form-select" onchange="filtroPuntuacion();">
+                <option value="">Todas</option>
+                <option value="5">5 estrellas</option>
+                <option value="4">4 estrellas o más</option>
+                <option value="3">3 estrellas o más</option>
+                <option value="2">2 estrellas o más</option>
+                <option value="1">1 estrella o más</option>
+            </select>
+        </div>
+    </section>
+    <!-- Sección de Reseñas -->
+    <section id="reseñas" class="container py-5">
+        <h2 class="text-center mb-4">Últimas Reseñas</h2>
+        <div class="row" id="listaReseñas">
+            <!-- Las reseñas se agregarán aquí dinámicamente -->
+        </div>
+    </section>
+    <!-- Formulario de Reseñas -->
+    <section id="formulario-reseña" class="container py-5">
+        <h2 class="text-center mb-4">Agrega tu Reseña</h2>
+        <form id="reseñaForm" onsubmit="return validaFormulario()">
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" required />
+                <div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+            </div>
+            <div class="mb-3">
+                <label for="libro" class="form-label">Libro</label>
+                <input type="text" class="form-control" id="libro" required />
+                <div class="invalid-feedback">
+                    Por favor, ingresa el nombre del libro.
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="puntuacion" class="form-label">Puntuación</label>
+                <!--
+Estrella llena: &#9733;
+Estrella vacía: &#9734;
+-->
+                <select class="form-select" id="puntuacion" required>
+                    <option value="5">★★★★★</option>
+                    <option value="4">★★★★☆</option>
+                    <option value="3">★★★☆☆</option>
+                    <option value="2">★★☆☆☆</option>
+                    <option value="1">★☆☆☆☆</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="comentario" class="form-label">Comentario</label>
+                <textarea class="form-control" id="comentario" rows="3" required></textarea>
+                <div class="invalid-feedback">Por favor, ingresa tu
+                    comentario.</div>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar Reseña</button>
+        </form>
+    </section>
+</body>
+
+</html>

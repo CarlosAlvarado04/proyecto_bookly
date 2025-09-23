@@ -67,7 +67,7 @@
         </div>
     </section>
     <!-- Formulario de Reseñas -->
-    <section id="formulario-reseña" class="container py-5">
+    <section id="formulario-resena" class="container py-5">
         <h2 class="text-center mb-4">Agrega tu Reseña</h2>
         <form id="reseñaForm" onsubmit="return validaFormulario()">
             <div class="mb-3">
@@ -85,13 +85,13 @@
             <div class="mb-3">
                 <label for="puntuacion" class="form-label">Puntuación</label>
                 <!--
-Estrella llena: &#9733;
+Estrella llena: &#9733; con el ; como el delimitador entre estrella y estrella 
 Estrella vacía: &#9734;
 -->
                 <select class="form-select" id="puntuacion" required>
                     <option value="5">★★★★★</option>
-                    <option value="4">★★★★☆</option>
-                    <option value="3">★★★☆☆</option>
+                    <option value="4">&#9733;&#9733;&#9733;&#9733;&#9734;</option>
+                    <option value="3">&#9733;&#9733;&#9733;&#9734;&#9734;</option>
                     <option value="2">★★☆☆☆</option>
                     <option value="1">★☆☆☆☆</option>
                 </select>
