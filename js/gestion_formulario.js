@@ -7,7 +7,7 @@ function validaFormulario() {
     let comentario = document.getElementById("comentario").value;
     let puntuacion = document.getElementById("puntuacion").value;
     let form = document.getElementById("resenaForm");
-      
+
     /* Validar el ingreso de los campos */
     if (!nombre || !libro || !comentario || !puntuacion) {
         form.classList.add("was-validated");
